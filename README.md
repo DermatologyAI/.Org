@@ -1,2 +1,2 @@
 # .Org
-@DermatologyAI, dev@Dermatology.AI.unisocial.net, Quanta A.I. Lab
+@DermatologyAI||DermatologistAI, dev@Dermatology.AI.unisocial.net, Quanta A.I. Lab
